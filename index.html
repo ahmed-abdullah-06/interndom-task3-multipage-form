@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed — Frontend Developer</title>
+  <meta name="description" content="Ahmed is a frontend developer in training at Interndom, building responsive, accessible websites with HTML, CSS and vanilla JavaScript.">
+  <meta name="theme-color" content="#f5f7fb">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M20 46 32 18l12 28M25 38h14' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Ahmed<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.42 1.42"></path>
+          </svg>
+        </button>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu" title="Open menu">
+          <span class="nav-toggle-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="status-pill"><span class="status-dot" aria-hidden="true"></span> Available for junior frontend roles</p>
+            <h1>Interfaces that feel <span class="text-gradient">effortless.</span></h1>
+            <p class="hero-lead">
+              I'm Ahmed, a frontend developer in training at Interndom. I turn clean design
+              into responsive, accessible websites using semantic HTML, modern CSS and just
+              enough vanilla JavaScript.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="contact.html">
+                Get in touch
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M5 12h14M13 6l6 6-6 6"></path>
+                </svg>
+              </a>
+              <a class="btn btn-ghost" href="about.html">More about me</a>
+            </div>
+            <ul class="hero-stats">
+              <li class="hero-stat"><strong>3</strong><span>pages, one system</span></li>
+              <li class="hero-stat"><strong>2</strong><span>themes, remembered</span></li>
+              <li class="hero-stat"><strong>100%</strong><span>hand-written code</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <article class="code-window" aria-hidden="true">
+              <div class="code-bar">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <span class="code-file">index.html</span>
+              </div>
+              <pre class="code-body"><code><span class="tok-comment">&lt;!-- good interfaces start here --&gt;</span>
+&lt;<span class="tok-tag">section</span> <span class="tok-attr">class</span>=<span class="tok-str">"hero"</span>&gt;
+  &lt;<span class="tok-tag">h1</span>&gt;Less noise. More signal.&lt;/<span class="tok-tag">h1</span>&gt;
+  &lt;<span class="tok-tag">p</span>&gt;Responsive, accessible, fast.&lt;/<span class="tok-tag">p</span>&gt;
+  &lt;<span class="tok-tag">a</span> <span class="tok-attr">href</span>=<span class="tok-str">"contact.html"</span>&gt;
+    Say hello
+  &lt;/<span class="tok-tag">a</span>&gt;
+&lt;/<span class="tok-tag">section</span>&gt;</code></pre>
+            </article>
+
+            <div class="float-card float-card--top" aria-hidden="true">
+              <span class="float-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                  <path d="M8 21h8M12 18v3"></path>
+                </svg>
+              </span>
+              <span><strong>Responsive</strong><span>320px to 1920px</span></span>
+            </div>
+
+            <div class="float-card float-card--bottom" aria-hidden="true">
+              <span class="float-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v2M12 19v2M5.6 5.6 7 7M17 17l1.4 1.4M3 12h2M19 12h2M5.6 18.4 7 17M17 7l1.4-1.4"></path>
+                  <circle cx="12" cy="12" r="4"></circle>
+                </svg>
+              </span>
+              <span><strong>Theme memory</strong><span>Saved in localStorage</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus areas -->
+    <section class="section" aria-labelledby="focus-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What I focus on</p>
+          <h2 class="section-title" id="focus-title">The invisible work that makes a site feel right.</h2>
+          <p class="section-lead">
+            Good frontend development is mostly quiet: sensible structure, layouts that adapt,
+            and interactions that behave exactly as people expect.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card" data-reveal>
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18M9 21V9"></path>
+              </svg>
+            </span>
+            <h3>Semantic structure</h3>
+            <p>
+              Clear heading hierarchies, landmark elements and markup that still makes sense
+              with the stylesheet switched off.
+            </p>
+          </article>
+
+          <article class="card" data-reveal>
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="13" rx="2"></rect>
+                <path d="M8 21h8M12 17v4"></path>
+              </svg>
+            </span>
+            <h3>Responsive by design</h3>
+            <p>
+              Fluid type, flexible grids and a mobile-first mindset keep every layout comfortable
+              from small phones to wide desktop screens.
+            </p>
+          </article>
+
+          <article class="card" data-reveal>
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3 1.9 4.8L19 9.7l-4.2 3.1L16 18l-4-2.6L8 18l1.2-5.2L5 9.7l5.1-1.9L12 3Z"></path>
+              </svg>
+            </span>
+            <h3>Interactions with intent</h3>
+            <p>
+              Vanilla JavaScript handles the menu, theme persistence and form validation —
+              no framework, no build step, no unnecessary weight.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured build -->
+    <section class="section section--tight" aria-labelledby="build-title">
+      <div class="container">
+        <div class="showcase" data-reveal>
+          <div>
+            <p class="eyebrow">Featured build</p>
+            <h2 id="build-title">This site, built from a blank folder.</h2>
+            <p>
+              A small three-page portfolio that does the fundamentals properly: a shared design
+              system, an accessible mobile menu, a validated contact form and a theme that
+              remembers your choice on every page.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Shared navbar and footer with active-page highlighting
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Animated hamburger menu for phones and small tablets
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Inline form validation with clear, friendly error messages
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Light and dark themes saved with localStorage
+              </li>
+            </ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="contact.html">
+                Try the contact form
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="theme-preview" aria-hidden="true">
+            <div class="preview-card preview-card--light">
+              <div class="preview-top">
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+                <span class="preview-label">LIGHT</span>
+              </div>
+              <span class="preview-title">Aa</span>
+              <span class="preview-line preview-line--title"></span>
+              <span class="preview-line"></span>
+              <span class="preview-line preview-line--short"></span>
+              <span class="preview-pill">Read more</span>
+            </div>
+            <div class="preview-card preview-card--dark">
+              <div class="preview-top">
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+                <span class="preview-dot"></span>
+                <span class="preview-label">DARK</span>
+              </div>
+              <span class="preview-title">Aa</span>
+              <span class="preview-line preview-line--title"></span>
+              <span class="preview-line"></span>
+              <span class="preview-line preview-line--short"></span>
+              <span class="preview-pill">Read more</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div class="cta-copy">
+            <p class="eyebrow">Next step</p>
+            <h2 id="cta-title">Let's build something clean.</h2>
+            <p>
+              I'm looking for a junior frontend role where I can keep learning and contribute
+              to interfaces people genuinely enjoy using. If that sounds useful, I'd love to hear from you.
+            </p>
+          </div>
+          <a class="btn btn-light" href="contact.html">
+            Say hello
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span>Ahmed<span class="brand-dot">.</span></span>
+          </a>
+          <p>
+            Frontend developer in training at Interndom. Building clean, responsive
+            interfaces with HTML, CSS and vanilla JavaScript.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h2 class="footer-title">Navigate</h2>
+          <ul class="footer-links">
+            <li><a class="footer-link" href="index.html" aria-current="page">Home</a></li>
+            <li><a class="footer-link" href="about.html">About</a></li>
+            <li><a class="footer-link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="footer-title">Elsewhere</h2>
+          <ul class="footer-links">
+            <li>
+              <a class="footer-link" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5 5 0 0 0 5 4.8 5.4 5.4 0 0 0 3.5 8.5c0 5.5 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"></path>
+                </svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a class="footer-link" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a class="footer-link" href="mailto:hello@example.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-10 6L2 7"></path>
+                </svg>
+                Email
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Ahmed. All rights reserved.</p>
+        <p>Built by hand · Interndom Frontend Development Internship</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
